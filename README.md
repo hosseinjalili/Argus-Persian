@@ -8,14 +8,66 @@
 
 > **نسخهٔ ۱٫۱٫۰ برای [Argus ۰٫۱۰٫۰](https://github.com/Ray-lea/Argus/releases/tag/v0.10.0)** هر ۲٬۵۹۹ پیام قابل ترجمه را پوشش می‌دهد. اگر نسخهٔ قبلی افزونه پوشش ۹۷٪ نشان می‌دهد، فایل جدید را با **Add…** دوباره اضافه کنید. نیازی به حذف نسخهٔ قبلی نیست.
 
+<a name="screenshots"></a>
+
 ## پیش‌نمایش ترجمه
+
+این تصاویر از **Argus ۰٫۱۰٫۰** با **افزونهٔ فارسی ۱٫۱٫۰** گرفته شده‌اند. نام پردازش‌ها، مسیرها، نشانی‌های شبکه و نمودارها همگی از داده‌های نمونه‌اند. برای دیدن هر تصویر در اندازهٔ اصلی روی آن بزنید.
+
+| پردازش‌ها | عملکرد پردازنده |
+| :---: | :---: |
+| [![پردازش‌ها در آرگوس فارسی](screenshots/processes.jpg)](screenshots/processes.jpg) | [![عملکرد پردازنده در آرگوس فارسی](screenshots/performance.jpg)](screenshots/performance.jpg) |
+
+<details>
+<summary>سرویس‌ها، راه‌اندازی، اتصال‌ها، تاریخچه، اجزا و دربارهٔ برنامه</summary>
+
+| سرویس‌ها | راه‌اندازی |
+| :---: | :---: |
+| [![سرویس‌ها در آرگوس فارسی](screenshots/services.jpg)](screenshots/services.jpg) | [![راه‌اندازی در آرگوس فارسی](screenshots/startup.jpg)](screenshots/startup.jpg) |
+
+| اتصال‌ها | تاریخچهٔ سیستم |
+| :---: | :---: |
+| [![اتصال‌ها در آرگوس فارسی](screenshots/network.jpg)](screenshots/network.jpg) | [![تاریخچهٔ سیستم در آرگوس فارسی](screenshots/history.jpg)](screenshots/history.jpg) |
+
+| اجزا | دربارهٔ برنامه |
+| :---: | :---: |
+| [![اجزا در آرگوس فارسی](screenshots/components.jpg)](screenshots/components.jpg) | [![دربارهٔ برنامه در آرگوس فارسی](screenshots/about.jpg)](screenshots/about.jpg) |
+
+</details>
+
+<details>
+<summary>تنظیمات فارسی · هر ۱۰ بخش</summary>
+
+در بخش‌هایی مثل مجوزها، Argus متن‌های حساس را از منابع داخلی خود نشان می‌دهد. به همین دلیل بعضی گزینه‌ها با وجود پوشش ۱۰۰٪ افزونه همچنان انگلیسی‌اند.
+
+| زبان و ظاهر | راه‌اندازی و سینی سیستم |
+| :---: | :---: |
+| [![زبان و ظاهر در آرگوس فارسی](screenshots/settings-appearance.jpg)](screenshots/settings-appearance.jpg) | [![راه‌اندازی و سینی سیستم در آرگوس فارسی](screenshots/settings-startup.jpg)](screenshots/settings-startup.jpg) |
+
+| میان‌برهای صفحه‌کلید | مجوزها |
+| :---: | :---: |
+| [![میان‌برهای صفحه‌کلید در آرگوس فارسی](screenshots/settings-shortcuts.jpg)](screenshots/settings-shortcuts.jpg) | [![مجوزها در آرگوس فارسی](screenshots/settings-permissions.jpg)](screenshots/settings-permissions.jpg) |
+
+| پویانمایی | داده‌ها و تاریخچه |
+| :---: | :---: |
+| [![پویانمایی در آرگوس فارسی](screenshots/settings-motion.jpg)](screenshots/settings-motion.jpg) | [![داده‌ها و تاریخچه در آرگوس فارسی](screenshots/settings-data.jpg)](screenshots/settings-data.jpg) |
+
+| دسترسی هوش مصنوعی | قواعد |
+| :---: | :---: |
+| [![دسترسی هوش مصنوعی در آرگوس فارسی](screenshots/settings-ai.jpg)](screenshots/settings-ai.jpg) | [![قواعد در آرگوس فارسی](screenshots/settings-rules.jpg)](screenshots/settings-rules.jpg) |
+
+| به‌روزرسانی‌ها | درون‌ریزی و برون‌بری |
+| :---: | :---: |
+| [![به‌روزرسانی‌ها در آرگوس فارسی](screenshots/settings-updates.jpg)](screenshots/settings-updates.jpg) | [![درون‌ریزی و برون‌بری در آرگوس فارسی](screenshots/settings-transfer.jpg)](screenshots/settings-transfer.jpg) |
+
+</details>
+
+<details>
+<summary>دو تصویر قبلی از نسخهٔ آزمایشی</summary>
 
 این تصاویر از نسخهٔ آزمایشی قبلی با داده‌های نمونه گرفته شده‌اند. در آن نسخه فارسی داخل برنامه بود، بنابراین ظاهر تنظیمات و متن بعضی پیام‌ها با نسخهٔ دارای افزونه فرق دارد.
 
 ![صفحهٔ راه‌اندازی با چیدمان راست‌به‌چپ](Argus-startup.png)
-
-<details>
-<summary>نمایش تنظیمات با قلم درشت در پنجرهٔ کوچک</summary>
 
 ![پیش‌نمایش تنظیمات با قلم درشت](Argus-minimum-large-text.png)
 
@@ -63,6 +115,8 @@
 
 ## English
 
+[View all nine tabs and ten Settings sections](#screenshots) in Argus v0.10.0 with the Persian plugin. The gallery uses simulated data.
+
 This community-maintained Persian (فارسی, `fa-IR`) plugin adds a right-to-left interface to [Argus for Windows](https://github.com/Ray-lea/Argus). It is a text-only JSON file. The Argus project does not review third-party translations.
 
 **Compatibility** — Plugin v1.1.0 covers all 2,599 messages open to translation in [Argus v0.10.0](https://github.com/Ray-lea/Argus/releases/tag/v0.10.0). If you see 97% with the previous plugin, add the new file again using **Add…**. You can leave the old copy in place.
@@ -82,7 +136,9 @@ To update, add the new file with the same plugin ID. To switch back, choose a bu
 
 ## Verification
 
-For v1.1.0, static checks against the [Argus v0.10.0 source](https://github.com/Ray-lea/Argus/tree/93879341c36fbc234654d6594be4fe9e6bf06f84) covered the English catalog, plugin policy, source fingerprints, placeholders and plural forms. The file contains 2,670 entries for 2,599 messages, including separate plural forms. No missing or stale translations were found. The screenshots above are from an earlier built-in translation with sample data. This plugin update has not been checked with the compiled CLI or tested in the app.
+For v1.1.0, static checks against the [Argus v0.10.0 source](https://github.com/Ray-lea/Argus/tree/93879341c36fbc234654d6594be4fe9e6bf06f84) covered the English catalog, plugin policy, source fingerprints, placeholders and plural forms. The file contains 2,670 entries for 2,599 messages, including separate plural forms. No missing or stale translations were found.
+
+The official Windows app loaded v1.1.0 and reported 100% coverage. The 18 new screenshots show the plugin running with sample data in Argus test mode. The two older previews show the earlier built-in translation.
 
 SHA-256 of `Argus-fa-IR.argusplugin` in v1.1.0
 
