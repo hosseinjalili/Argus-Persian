@@ -6,7 +6,9 @@
 
 **[دانلود افزونهٔ فارسی](https://github.com/hosseinjalili/Argus-Persian/releases/latest/download/Argus-fa-IR.argusplugin)** · [English guide](#english)
 
-> **نسخهٔ ۱٫۱٫۰ برای [Argus ۰٫۱۰٫۰](https://github.com/Ray-lea/Argus/releases/tag/v0.10.0)** هر ۲٬۵۹۹ پیام قابل ترجمه را پوشش می‌دهد. اگر نسخهٔ قبلی افزونه پوشش ۹۷٪ نشان می‌دهد، فایل جدید را با **Add…** دوباره اضافه کنید. نیازی به حذف نسخهٔ قبلی نیست.
+> **نسخهٔ ۱٫۱٫۱ برای [Argus ۰٫۱۰٫۰](https://github.com/Ray-lea/Argus/releases/tag/v0.10.0)** هر ۲٬۵۹۹ پیام قابل ترجمه را پوشش می‌دهد. برای به‌روزرسانی، فایل جدید را با **Add…** دوباره اضافه کنید. نیازی به حذف نسخهٔ قبلی نیست.
+
+در [نسخهٔ ۱٫۱٫۱](https://github.com/hosseinjalili/Argus-Persian/releases/tag/v1.1.1) متن ۹۵ پیام را پس از بررسی [پیشنهادهای جامعهٔ فارسی‌زبان](https://github.com/Ray-lea/Argus/discussions/1051) بازبینی کردیم. برای نمونه، راهنمای جابه‌جایی ستون‌ها اکنون به نام فهرست «ترتیب ستون‌ها» اشاره می‌کند تا در چیدمان راست‌به‌چپ هم روشن باشد.
 
 <a name="screenshots"></a>
 
@@ -119,7 +121,7 @@
 
 This community-maintained Persian (فارسی, `fa-IR`) plugin adds a right-to-left interface to [Argus for Windows](https://github.com/Ray-lea/Argus). It is a text-only JSON file. The Argus project does not review third-party translations.
 
-**Compatibility** — Plugin v1.1.0 covers all 2,599 messages open to translation in [Argus v0.10.0](https://github.com/Ray-lea/Argus/releases/tag/v0.10.0). If you see 97% with the previous plugin, add the new file again using **Add…**. You can leave the old copy in place.
+**Compatibility** — Plugin v1.1.1 covers all 2,599 messages open to translation in [Argus v0.10.0](https://github.com/Ray-lea/Argus/releases/tag/v0.10.0). To upgrade, add the new file using **Add…**. You can leave the old copy in place.
 
 1. [Download Argus-fa-IR.argusplugin](https://github.com/hosseinjalili/Argus-Persian/releases/latest/download/Argus-fa-IR.argusplugin). Keep the original extension.
 2. Open **Settings → Language and appearance → Language plugins → Add…** and choose the file.
@@ -136,14 +138,14 @@ To update, add the new file with the same plugin ID. To switch back, choose a bu
 
 ## Verification
 
-For v1.1.0, static checks against the [Argus v0.10.0 source](https://github.com/Ray-lea/Argus/tree/93879341c36fbc234654d6594be4fe9e6bf06f84) covered the English catalog, plugin policy, source fingerprints, placeholders and plural forms. The file contains 2,670 entries for 2,599 messages, including separate plural forms. No missing or stale translations were found.
+For v1.1.1, static checks against the [Argus v0.10.0 source](https://github.com/Ray-lea/Argus/tree/93879341c36fbc234654d6594be4fe9e6bf06f84) covered the English catalog, plugin policy, source fingerprints, placeholders and plural forms. The file contains 2,670 entries for 2,599 messages, including separate plural forms. No missing or stale translations were found.
 
-The official Windows app loaded v1.1.0 and reported 100% coverage. The 18 new screenshots show the plugin running with sample data in Argus test mode. The two older previews show the earlier built-in translation.
+Argus v0.10.0 for Windows loaded all 2,670 entries of v1.1.1 in an isolated test with sample data. The 18 gallery screenshots show v1.1.0 in the same test mode. The two older previews show the earlier built-in translation.
 
-SHA-256 of `Argus-fa-IR.argusplugin` in v1.1.0
+SHA-256 of `Argus-fa-IR.argusplugin` in v1.1.1
 
 ```text
-51cddd70959eace0eac9c8e264c1b957d8e7ea2dd0c41c3ec1d0f14c614d6bcb
+1d8e448d4ef2a0b7f8000d95b32f882ba79aba5d306208a13b8c9855fbdf9083
 ```
 
 To check the plugin yourself, run these commands from the [Argus source tree](https://github.com/Ray-lea/Argus) with the plugin file in the current directory.
@@ -155,6 +157,6 @@ cargo run --locked -p argus-plugin-cli -- stats Argus-fa-IR.argusplugin
 
 ## Credits and license
 
-Persian translation by [hosseinjalili](https://github.com/hosseinjalili), adapted from [Argus PR #864](https://github.com/Ray-lea/Argus/pull/864) with AI assistance. English source strings and the application shown in the screenshots are by the [Argus contributors](https://github.com/Ray-lea/Argus). Screenshots use simulated data.
+Persian translation by [hosseinjalili](https://github.com/hosseinjalili), adapted from [Argus PR #864](https://github.com/Ray-lea/Argus/pull/864) with AI assistance. Thanks to [cludeblue](https://github.com/Ray-lea/Argus/discussions/1051) for the community review that prompted the v1.1.1 wording fixes. English source strings and the application shown in the screenshots are by the [Argus contributors](https://github.com/Ray-lea/Argus). Screenshots use simulated data.
 
 Licensed under [AGPL-3.0-or-later](LICENSE). See the upstream [plugin guide](https://github.com/Ray-lea/Argus/blob/main/docs/guide/settings/language-plugins.md) and [authoring guide](https://github.com/Ray-lea/Argus/blob/main/docs/development/plugins.md) in Chinese.
