@@ -6,9 +6,9 @@
 
 **[دانلود افزونهٔ فارسی](https://github.com/hosseinjalili/Argus-Persian/releases/latest/download/Argus-fa-IR.argusplugin)** · [English guide](#english)
 
-> **نسخهٔ ۱٫۱٫۱ برای [Argus ۰٫۱۰٫۰](https://github.com/Ray-lea/Argus/releases/tag/v0.10.0)** هر ۲٬۵۹۹ پیام قابل ترجمه را پوشش می‌دهد. برای به‌روزرسانی، فایل جدید را با **Add…** دوباره اضافه کنید. نیازی به حذف نسخهٔ قبلی نیست.
+> **نسخهٔ ۱٫۲٫۰ برای [Argus ۰٫۱۰٫۱](https://github.com/Ray-lea/Argus/releases/tag/v0.10.1)** هر ۲٬۷۱۸ پیام قابل ترجمه را پوشش می‌دهد. برای به‌روزرسانی، فایل جدید را با **Add…** دوباره اضافه کنید. نیازی به حذف نسخهٔ قبلی نیست.
 
-در [نسخهٔ ۱٫۱٫۱](https://github.com/hosseinjalili/Argus-Persian/releases/tag/v1.1.1) متن ۹۵ پیام را پس از بررسی [پیشنهادهای جامعهٔ فارسی‌زبان](https://github.com/Ray-lea/Argus/discussions/1051) بازبینی کردیم. برای نمونه، راهنمای جابه‌جایی ستون‌ها اکنون به نام فهرست «ترتیب ستون‌ها» اشاره می‌کند تا در چیدمان راست‌به‌چپ هم روشن باشد.
+اگر بعد از به‌روزرسانی Argus پوشش ۹۵٪ می‌بینید، افزونه را به [نسخهٔ ۱٫۲٫۰](https://github.com/hosseinjalili/Argus-Persian/releases/tag/v1.2.0) به‌روز کنید. در این نسخه ۱۲۸ پیام تازه را ترجمه و ۶ ترجمه را با متن جدید برنامه هماهنگ کردیم. ۹ ورودی منسوخ را هم حذف کردیم. حالا می‌توانید در ویرایشگر فارسی، شاخص‌ها را گروه‌بندی کنید، فاصله و رنگ آن‌ها را تغییر دهید و سبک دلخواهتان را ذخیره کنید.
 
 <a name="screenshots"></a>
 
@@ -109,7 +109,7 @@
 | به‌روزرسانی‌ها | نصب به‌روزرسانی، کانال انتشار و منبع دانلود |
 | درون‌ریزی و برون‌بری | خواندن یا ذخیرهٔ فایل تنظیمات |
 
-در نتیجه ممکن است عنوان بخش فارسی و متن کارت‌های آن انگلیسی باشد. نصب دوباره این محدودیت را تغییر نمی‌دهد. [قواعد ترجمهٔ Argus](https://github.com/Ray-lea/Argus/blob/v0.10.0/resources/plugin-policy.json) فهرست کامل متن‌های محافظت‌شده را مشخص می‌کند. نصب‌کننده، تاریخچهٔ تغییرات و پنجره‌های ویندوز هم خارج از پوشش افزونه‌اند.
+در نتیجه ممکن است عنوان بخش فارسی و متن کارت‌های آن انگلیسی باشد. نصب دوباره این محدودیت را تغییر نمی‌دهد. [قواعد ترجمهٔ Argus](https://github.com/Ray-lea/Argus/blob/v0.10.1/resources/plugin-policy.json) فهرست کامل متن‌های محافظت‌شده را مشخص می‌کند. نصب‌کننده، تاریخچهٔ تغییرات و پنجره‌های ویندوز هم خارج از پوشش افزونه‌اند.
 
 اگر ترجمه‌ای نیاز به اصلاح دارد، [گزارش بدهید](https://github.com/hosseinjalili/Argus-Persian/issues/new). نام صفحه، عبارت فعلی و پیشنهادتان را بنویسید. پیش از فرستادن تصویر، اطلاعات شخصی را بپوشانید.
 
@@ -121,7 +121,7 @@
 
 This community-maintained Persian (فارسی, `fa-IR`) plugin adds a right-to-left interface to [Argus for Windows](https://github.com/Ray-lea/Argus). It is a text-only JSON file. The Argus project does not review third-party translations.
 
-**Compatibility** — Plugin v1.1.1 covers all 2,599 messages open to translation in [Argus v0.10.0](https://github.com/Ray-lea/Argus/releases/tag/v0.10.0). To upgrade, add the new file using **Add…**. You can leave the old copy in place.
+**Compatibility** — Plugin v1.2.0 covers all 2,718 messages open to translation in [Argus v0.10.1](https://github.com/Ray-lea/Argus/releases/tag/v0.10.1). [This update](https://github.com/hosseinjalili/Argus-Persian/releases/tag/v1.2.0) adds 128 messages, revises six translations and removes nine obsolete entries. To upgrade, add the new file using **Add…**. You can leave the old copy in place.
 
 1. [Download Argus-fa-IR.argusplugin](https://github.com/hosseinjalili/Argus-Persian/releases/latest/download/Argus-fa-IR.argusplugin). Keep the original extension.
 2. Open **Settings → Language and appearance → Language plugins → Add…** and choose the file.
@@ -132,20 +132,20 @@ To update, add the new file with the same plugin ID. To switch back, choose a bu
 
 ### Why some settings stay in English
 
-100% coverage counts only messages that [Argus allows plugins to translate](https://github.com/Ray-lea/Argus/blob/v0.10.0/resources/plugin-policy.json). To keep third-party translations from changing permission descriptions and sensitive prompts, Argus uses built-in wording for **Language plugins**, **Permissions**, **AI access (MCP)**, **Updates** and **Import and export**. This plugin uses English as its fallback. Section headings can be Persian while the controls below them remain in English. Reinstalling the plugin will not change this. The installer, release notes and Windows dialogs are outside its scope.
+100% coverage counts only messages that [Argus allows plugins to translate](https://github.com/Ray-lea/Argus/blob/v0.10.1/resources/plugin-policy.json). To keep third-party translations from changing permission descriptions and sensitive prompts, Argus uses built-in wording for **Language plugins**, **Permissions**, **AI access (MCP)**, **Updates** and **Import and export**. This plugin uses English as its fallback. Section headings can be Persian while the controls below them remain in English. Reinstalling the plugin will not change this. The installer, release notes and Windows dialogs are outside its scope.
 
 [Report a translation issue](https://github.com/hosseinjalili/Argus-Persian/issues/new) or [reply in the Argus community thread](https://github.com/Ray-lea/Argus/discussions/915).
 
 ## Verification
 
-For v1.1.1, static checks against the [Argus v0.10.0 source](https://github.com/Ray-lea/Argus/tree/93879341c36fbc234654d6594be4fe9e6bf06f84) covered the English catalog, plugin policy, source fingerprints, placeholders and plural forms. The file contains 2,670 entries for 2,599 messages, including separate plural forms. No missing or stale translations were found.
+For v1.2.0, static checks against the [Argus v0.10.1 source](https://github.com/Ray-lea/Argus/tree/f5dcdf717a2207e322218ed03a403c9b4dbb54e8) covered the English catalog, plugin policy, source fingerprints, placeholders and plural forms. The file contains 2,793 entries for 2,718 messages, including separate plural forms. No missing or stale translations were found.
 
-Argus v0.10.0 for Windows loaded all 2,670 entries of v1.1.1 in an isolated test with sample data. The 18 gallery screenshots show v1.1.0 in the same test mode. The two older previews show the earlier built-in translation.
+Argus v0.10.1 for Windows loaded all 2,793 entries of v1.2.0 in an isolated test with sample data. The 18 gallery screenshots show v1.1.0 in Argus v0.10.0. The two older previews show the earlier built-in translation.
 
-SHA-256 of `Argus-fa-IR.argusplugin` in v1.1.1
+SHA-256 of `Argus-fa-IR.argusplugin` in v1.2.0
 
 ```text
-1d8e448d4ef2a0b7f8000d95b32f882ba79aba5d306208a13b8c9855fbdf9083
+8129a59cc73ee7aca32cc9089caf76255a14ceea141d2c1818668ced78653c4a
 ```
 
 To check the plugin yourself, run these commands from the [Argus source tree](https://github.com/Ray-lea/Argus) with the plugin file in the current directory.
